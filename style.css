@@ -1,0 +1,22 @@
+/* 전체 기본 설정 */
+
+html,
+body {
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+
+  background: rgb(3, 5, 15);
+
+  font-family: Arial, sans-serif;
+}
+
+
+/* 캔버스 */
+
+canvas {
+
+  display: block;
+}
